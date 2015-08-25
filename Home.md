@@ -77,3 +77,7 @@ http://git.io/v3DRc
 http://git.io/v3DRB
 - [x] vag.sh
 http://git.io/v3DR0
+- [x] one.dark.sh
+http://git.io/vs7Ut
+- [x] one.light.sh
+http://git.io/vs7UQ
